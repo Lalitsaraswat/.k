@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Get Well Soon Komal 🌸</title>
+    <link rel="stylesheet" href="/something/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-flower">🌸</div>
+            <h2 class="loading-title">Loading Sweet Wishes...</h2>
+            <div class="loading-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+            <p class="loading-text">For Komal 💝</p>
+        </div>
+        <div class="loading-particles">
+            <span class="load-particle">✨</span>
+            <span class="load-particle">🌸</span>
+            <span class="load-particle">💖</span>
+            <span class="load-particle">🌺</span>
+            <span class="load-particle">⭐</span>
+        </div>
+    </div>
+
+    <!-- Aurora Background -->
+    <div class="aurora-container">
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="aurora aurora-3"></div>
+        <div class="aurora aurora-4"></div>
+        <div class="aurora aurora-5"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Shooting Stars -->
+    <div class="shooting-stars" id="shootingStars"></div>
+
+    <!-- Falling Petals -->
+    <div class="falling-petals" id="fallingPetals"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sound Toggle -->
+        <button class="sound-toggle" id="soundToggle" onclick="toggleSound()">
+            <i class="fas fa-volume-up"></i>
+        </button>
+
+        <div class="card" id="greetingCard">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="shine-effect"></div>
+                    <div class="flower-container">
+                        <span class="flower">🌸</span>
+                        <span class="flower">🌺</span>
+                        <span class="flower">🌻</span>
+                        <span class="flower">🌷</span>
+                        <span class="flower">💐</span>
+                    </div>
+                    <h1 class="title">🌺 Get Well Soon 🌺</h1>
+                    <p class="subtitle">Komal</p>
+                    <div class="flower-beat">
+                        <span class="flower-anim">🌸</span>
+                        <span class="flower-anim">🌺</span>
+                        <span class="flower-anim">🌻</span>
+                    </div>
+                    <button class="reveal-btn" onclick="revealMessage()">
+                        Click for a Surprise 💝
+                    </button>
+                </div>
+                <div class="card-back">
+                    <div class="shine-effect"></div>
+                    <div class="flower-container">
+                        <span class="flower">🌸</span>
+                        <span class="flower">🌺</span>
+                        <span class="flower">🌻</span>
+                        <span class="flower">🌷</span>
+                        <span class="flower">💐</span>
+                    </div>
+                    <h2 class="message-title">💝 Dear Komal 💝</h2>
+                    <div class="message-box">
+                        <p class="message" id="typedMessage"></p>
+                    </div>
+                    <button class="back-btn" onclick="goBack()">
+                        Back 🌸
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="buttons-container">
+            <button class="action-btn btn-1" onclick="triggerCelebration(1)">
+                💐 Send Wishes
+            </button>
+            <button class="action-btn btn-2" onclick="triggerCelebration(2)">
+                🌟 Send Strength
+            </button>
+            <button class="action-btn btn-3" onclick="triggerCelebration(3)">
+                🎉 Get Happy
+            </button>
+        </div>
+
+        <!-- Message Display -->
+        <div class="message-display" id="messageDisplay">
+            <p id="messageText"></p>
+        </div>
+
+        <!-- Heart Animation Container -->
+        <div class="hearts-container" id="heartsContainer"></div>
+    </div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <!-- Floating Emojis Container -->
+    <div class="floating-emojis" id="floatingEmojis"></div>
+
+    <script src="/something/script.js"></script>
+    <script src="/something/main.js"></script>
+</body>
+</html>
+
